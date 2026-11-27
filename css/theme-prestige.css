@@ -765,3 +765,28 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* CTA copy stays in the dark half of the photograph */
 .ph-cta-band .inner p { max-width: 46ch; }
+
+/* ── Inner-page banner (render_page_hero) ─────────────────────────── */
+#hero-wrap .cover-50 { position: relative; }
+#hero-wrap:after {
+    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(8, 8, 10, .55) 0%, rgba(8, 8, 10, .45) 40%, rgba(8, 8, 10, .78) 100%);
+}
+#hero-wrap .caption-wrap { z-index: 2; }
+#hero-wrap .hero-caption { position: relative; z-index: 2; max-width: 900px; }
+#hero-wrap .hero-caption h1 {
+    font-family: var(--ph-display);
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.1;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, .45);
+}
+#hero-wrap .hero-caption h1 span {
+    font-family: var(--ph-body);
+    font-size: .8rem !important;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    margin-top: .9rem;
+    color: var(--ph-brass-lt) !important;
+    opacity: 1 !important;
+}
