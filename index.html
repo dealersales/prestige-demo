@@ -26,7 +26,7 @@
     <!-- Header logo: the first image painted once the splash has faded -->
     <link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
         <!-- LCP: preload the first homepage hero frame (the slideshow rotates from here) -->
-    <link rel="preload" as="image" href="assets/img/hero/webp/hero-2-1920.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/img/hero/webp/hero-1-1920.webp" fetchpriority="high">
         <!-- Bootstrap CSS -->
     <link href="assets/vendor/bootstrap.min.css?v=1793377866" rel="stylesheet">
     <!-- Critical CSS -->
@@ -34,7 +34,7 @@
     <!-- Custom Styles -->
     <link href="css/style.css?v=1793957662" rel="stylesheet">
     <!-- Prestige theme skin (loaded last so it wins) -->
-    <link href="css/theme-prestige.css?v=1795788621" rel="stylesheet">
+    <link href="css/theme-prestige.css?v=1795793407" rel="stylesheet">
     <!-- Font Awesome (core + solid + brands only) -->
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" onload="this.rel='stylesheet'">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" onload="this.rel='stylesheet'">
@@ -230,8 +230,8 @@
 
 <!-- Hero -->
 <section class="ph-hero">
-    <div id="hero" class="ph-hero-bg" style="background-image:url('assets/img/hero/webp/hero-2-1920.webp')"
-         data-hero-slides='["assets/img/hero/webp/hero-2-1920.webp","assets/img/hero/webp/hero-1-1920.webp"]'></div>
+    <div id="hero" class="ph-hero-bg" style="background-image:url('assets/img/hero/webp/hero-1-1920.webp')"
+         data-hero-slides='["assets/img/hero/webp/hero-1-1920.webp","assets/img/hero/webp/hero-2-1920.webp"]'></div>
     <div class="ph-hero-inner">
         <div class="container">
             <div class="ph-hero-copy">
@@ -380,7 +380,7 @@
         <div class="row g-5 align-items-center">
             <div class="col-lg-6">
                 <div class="ph-welcome-media">
-                    <img src="assets/img/editorial/interior.webp" width="1200" height="900" alt="Leather interior of a car prepared for sale at Prestige Motors" loading="lazy">
+                    <img src="assets/img/editorial/coupe.webp" width="1200" height="900" alt="A sports coupe prepared and ready for collection at Prestige Motors" loading="lazy">
                 </div>
             </div>
             <div class="col-lg-6 ph-welcome-copy">
@@ -578,7 +578,7 @@
             </div>
             <div class="col-lg-7">
                 <a class="ph-visit-media" href="https://www.google.com/maps/search/?api=1&query=Unit%207%2C%20Attercliffe%20Road%2C%20Sheffield%20S9%203QQ" target="_blank" rel="noopener">
-                    <img src="assets/img/editorial/showroom.webp" width="1200" height="800" alt="Inside the Prestige Motors showroom in {{TOWN}}" loading="lazy">
+                    <img src="assets/img/editorial/showroom.webp" width="1200" height="800" alt="A prestige 4x4 prepared for sale at Prestige Motors in Sheffield" loading="lazy">
                     <span class="ph-visit-media-tag"><i class="fa-solid fa-location-dot"></i> Open in Google Maps</span>
                 </a>
             </div>
@@ -641,19 +641,19 @@
 <footer id="footer" class="ph-footer">
     <div class="container">
         <div class="row g-4 g-lg-5 pb-4 pb-lg-5">
-            <div class="col-12 col-lg-4">
+            <div class="col-12 col-lg-5">
                 <a class="logo mb-3 d-inline-block" rel="home" href="index.html" aria-label="Prestige Motors home">
                                         <img src="assets/logo-light.png" alt="Prestige Motors" title="Prestige Motors" width="400" height="120">
                 </a>
                 <p class="mb-4" style="max-width:22rem">Hand-picked prestige and performance cars, prepared and inspected in Sheffield.</p>
                 <div class="d-flex flex-column gap-2">
-                    <a href="tel:{{PHONE_TEL}}"><i class="fa-solid fa-fw fa-phone me-2" style="color:var(--ph-brass-lt)"></i>{{PHONE}}</a>
+                    <a href="tel:01144960138"><i class="fa-solid fa-fw fa-phone me-2" style="color:var(--ph-brass-lt)"></i>0114 496 0138</a>
                     <a href="mailto:sales@prestigemotors.co.uk"><i class="fa-solid fa-fw fa-envelope me-2" style="color:var(--ph-brass-lt)"></i>sales@prestigemotors.co.uk</a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Unit%207%2C%20Attercliffe%20Road%2C%20Sheffield%20S9%203QQ" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot me-2" style="color:var(--ph-brass-lt)"></i>{{ADDRESS}}</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Unit%207%2C%20Attercliffe%20Road%2C%20Sheffield%20S9%203QQ" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot me-2" style="color:var(--ph-brass-lt)"></i>Unit 7, Attercliffe Road, Sheffield S9 3QQ</a>
                 </div>
                             </div>
 
-            <div class="col-6 col-lg-2">
+            <div class="col-6 col-lg-3">
                 <div class="ph-f-title">Explore</div>
                 <ul>
                     <li><a href="stock.html">Cars for Sale</a></li>
@@ -666,7 +666,7 @@
                 </ul>
             </div>
 
-            <div class="col-6 col-lg-3">
+            <div class="col-6 col-lg-4">
                 <div class="ph-f-title">Opening Hours</div>
                                 <div class="ph-badge-open mb-3"><span class="d"></span>Open now</div>
                                 <ul class="ph-hours" style="color:rgba(255,255,255,.7)">
@@ -674,13 +674,6 @@
                 <p class="small mt-3 mb-0" style="color:rgba(255,255,255,.45)">Viewing by appointment is always welcome &mdash; call ahead and we will have the car ready.</p>
             </div>
 
-            <div class="col-12 col-lg-3">
-                <div class="ph-f-title">Find Us</div>
-                <div class="map mb-3" style="min-height:210px">
-                    <iframe src="https://www.google.com/maps?q=Unit%207%2C%20Attercliffe%20Road%2C%20Sheffield%20S9%203QQ&z=14&output=embed" title="View Prestige Motors on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>
-                <a class="btn btn-outline-light btn-sm" href="contact.html">Get directions</a>
-            </div>
         </div>
 
                 <div id="footer-makes" class="border-top py-4 d-print-none">
@@ -749,7 +742,7 @@
         
         <div class="ph-legal py-4">
             <p class="mb-2">
-                <span>{{COMPANY_NAME}}</span>
+                <span>Prestige Motors (Sheffield) Ltd</span>
                                                             </p>
                         <p class="mb-0">
                 <a href="faq.html">FAQ</a>
@@ -765,7 +758,7 @@
         </div>
 
         <div class="ph-bar-bottom d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
-            <div>&copy; 2026 {{COMPANY_NAME}}. All rights reserved.</div>
+            <div>&copy; 2026 Prestige Motors (Sheffield) Ltd. All rights reserved.</div>
             <div><p class="small lh-lg mb-0">Stock managed with <a class="link-underline-secondary link-offset-2" href="https://carro.systems" rel="noopener">Carro</a>.</p></div>
         </div>
     </div>
@@ -774,14 +767,14 @@
 <div id="fixed-btns" class="position-fixed mt-5 d-none d-xl-flex flex-column align-items-center top-50 end-0 gap-2 p-1 px-2 border border-end-0 fw-bold">
     <a id="scroll-to-top" role="button" class="btn btn-icon btn-sm no-gradient text-inherit d-none d-lg-inline-block" data-bs-toggle="tooltip" data-bs-placement="left" title="Jump to top"><i class="fa-solid fa-angle-up fa-xl"></i></a>
     <a class="vstack align-items-center text-decoration-none" title="Find Us" href="contact.html#map">
-        <span class="btn btn-icon btn-sm btn-primary"><i class="fa-solid fa-location-dot"></i></span>
+        <span class="btn btn-icon btn-sm btn-secondary"><i class="fa-solid fa-location-dot"></i></span>
         <div class="small">Find Us</div>
     </a>
     <a role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" class="vstack align-items-center text-decoration-none" title="Search our stock">
         <span class="btn btn-icon btn-sm btn-primary"><i class="fa-solid fa-search"></i></span>
         <div class="small">Search</div>
     </a>
-    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/{{WHATSAPP}}" class="vstack align-items-center text-decoration-none" title="Chat with Prestige Motors via WhatsApp">
+    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/01144960138" class="vstack align-items-center text-decoration-none" title="Chat with Prestige Motors via WhatsApp">
         <span class="btn btn-icon btn-sm btn-whatsapp"><i class="fa-brands fa-whatsapp"></i></span>
         <div class="small">Chat</div>
     </a>
@@ -792,7 +785,7 @@
         <i class="fa-solid fa-filter d-block fa-sm lh-1 mb-1"></i>
         <small class="lh-1 opacity-75">Filter Results</small>
     </a>
-        <a href="tel:{{PHONE_TEL}}" title="Call Prestige Motors" class="text-center px-2 py-1 border-start col lh-1">
+        <a href="tel:01144960138" title="Call Prestige Motors" class="text-center px-2 py-1 border-start col lh-1">
         <i class="fa-solid fa-phone d-block fa-sm lh-1 mb-1"></i>
         <small class="lh-1 opacity-75">Call Us</small>
     </a>
