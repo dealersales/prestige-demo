@@ -948,11 +948,11 @@ a.reset-btn,
 .reset-btn:hover,
 .reset-btn:focus { background: var(--ph-ink) !important; color: #fff !important; }
 
-/* Car cards: no hover motion on the photograph */
-.vehicle .img img,
+/* Car cards: no hover motion on the photograph.
+   critical.css centres the photo with .img img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+   so never set transform on these images — touching it drops the photo into the bottom-right corner. */
 .vehicle .img img:not(:last-of-type) { transition: none !important; }
-.vehicle .img img:hover,
-.vehicle .img img:not(:last-of-type):hover { opacity: 1 !important; transform: none !important; }
+.vehicle .img img:not(:last-of-type):hover { opacity: 1 !important; }
 .vehicle.card:hover { transform: none; }
 
 /* Explicit ink button (Contact Us on Looking Ahead) */
@@ -982,8 +982,3 @@ a.reset-btn,
     font-family: var(--ph-display); font-size: 1.05rem;
 }
 .ph-review .text-gold { color: var(--ph-brass); }
-
-
-.ph-cover-band .container { background: #ff8800 !important; }
-.ph-cover-band .row { background: #00ff00 !important; }
-.ph-cover-band .col-lg-5 { background: #ff00ff !important; }
