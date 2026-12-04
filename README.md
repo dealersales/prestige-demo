@@ -1,6 +1,7 @@
-# Prestige — dealer template demo
+# Dealer Template Prestige Version 1 — demo
 
-Static preview of the **Prestige** dealer template, the second DSC skin alongside the Parkside-derived one.
+Static preview of **Dealer Template Prestige Version 1**, the second DSC dealer template alongside the
+Parkside-derived one.
 
 Live preview: https://dealersales.github.io/prestige-demo/
 

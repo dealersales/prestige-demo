@@ -1,9 +1,13 @@
 /* ==========================================================================
-   DSC "Prestige" dealer template skin
-   Loaded after css/style.css. Recolours the compiled Parkside CSS via its
-   Bootstrap variables, then restyles the surfaces the markup layer renders.
+   Dealer Template — Prestige Version 1
+   DSC dealer template skin. Loaded after css/style.css. Recolours the compiled
+   Parkside CSS via its Bootstrap variables, then restyles the surfaces the
+   markup layer renders.
    Palette: ink #111114 / warm paper #faf8f4 / brass #b08d3f
    Type: Playfair Display (display) + Mulish (body)
+   --------------------------------------------------------------------------
+   Version 1 is frozen for dealers already shown it. Design changes that a
+   dealer would notice go into Prestige Version 2, not into this file.
    ========================================================================== */
 
 /* --- Fonts ---------------------------------------------------------------- */
